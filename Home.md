@@ -1,5 +1,7 @@
 https://github.com/progii-tsp-frre-utn/material
 
+https://www.youtube.com/watch?v=nJBNMN4Dwss
+
 
 el constructor sirve para crear objetos, es un método de la clase es decir q esta en ella, se utilizan cuando quiera inicializar un valor, también son propios de cada clase, es decir q cada clase su constructor 
 
